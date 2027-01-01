@@ -3,8 +3,7 @@ Founder, with a ❤️ for **Engineering** (*Building **investa.rw***).
 #### Contact: 
    - Professional: iradukunda@button.org.rw (recommended)
    - Personal Email: irfiacre@gmail.com
-   - LinkedIn: [irfiacre](https://www.linkedin.com/in/irfiacre/)
-   - Checkout my content 
+   - Socials: [LinkedIn](https://www.linkedin.com/in/irfiacre/), [X](https://x.com/alleluafiacre), [Instagram](https://www.instagram.com/irfiacre/).
 
 #### What I'm proud of:
 - Close to 1000 people who have used investa, and still going!
