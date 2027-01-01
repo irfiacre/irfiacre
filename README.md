@@ -1,4 +1,4 @@
-Founder @ Button, with a love for AI Engineering (Opensource contributor @langchain).
+Founder @ Button, with a ❤️ for **Engineering** (Opensource contributor @langchain).
 
 #### 📫 How to reach me: 
    - Email: irfiacre@gmail.com | iradukunda@button.org.rw
